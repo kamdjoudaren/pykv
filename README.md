@@ -1,5 +1,6 @@
 # PyKV — Persistent Key-Value Storage Engine
 
+[![PyKV CI](https://github.com/kamdjoudaren/pykv/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/kamdjoudaren/pykv/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![Version](https://img.shields.io/badge/version-0.3.0-blue)
 ![Status](https://img.shields.io/badge/status-active_development-orange)
