@@ -1,0 +1,63 @@
+# Ne jamais versionner : secrets, identifiants, données sensibles
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!example.tfvars
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+# C++
+build*/
+cmake-build-*/
+*.o
+*.a
+*.so
+compile_commands.json
+# Données et artefacts lourds (versionner leur hash, pas le fichier)
+*.parquet
+*.npy
+*.pt
+*.ckpt
+mlruns/
+data/raw/
+# Divers
+.DS_Store
+.idea/
+.vscode/
+
+# PyKV - Local databases and temporary files
+*.bin
+*.db
+*.log
+*.tmp
+*.backup
+*.debug-backup
+*.debug2-backup
+
+# Local debugging exercises
+/injecteur_pykv.py
+/injecteur_pykv_2.py
+/a.py
+/b.cpp
+/j.html
+
+# Test and coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+

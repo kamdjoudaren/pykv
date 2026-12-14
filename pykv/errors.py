@@ -1,0 +1,3 @@
+
+class CorruptionError(ValueError):
+    pass
